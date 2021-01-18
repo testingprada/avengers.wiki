@@ -4,4 +4,4 @@
 
 
 ## Instalacion
-para ver los pasos necesarios para instalar[enlace](instalacion)
+para ver los pasos necesarios para instalar [enlace](instalacion)
